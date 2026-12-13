@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Hotels | StayEase</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">Stay<span>Ease</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="hotels.html">Hotels</a>
+    <a href="my-bookings.html">My Bookings</a>
+  </nav>
+</header>
+
+<section class="page-banner">
+  <h1>Explore Hotels</h1>
+  <p>Discover your next perfect destination.</p>
+</section>
+
+<section class="section">
+  <div class="filters">
+    <input type="text" id="filterCity" placeholder="Search city">
+    <select id="priceFilter">
+      <option value="all">All Prices</option>
+      <option value="2000">Under ₹2,000</option>
+      <option value="4000">Under ₹4,000</option>
+      <option value="6000">Under ₹6,000</option>
+    </select>
+  </div>
+
+  <div id="allHotels" class="hotel-grid"></div>
+</section>
+
+<footer>
+  <h2>StayEase</h2>
+  <p>© 2026 StayEase</p>
+</footer>
+
+<script src="app.js"></script>
+<script src="hotels.js"></script>
+</body>
+</html>

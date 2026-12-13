@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StayEase | Hotel Booking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="index.html" class="logo">Stay<span>Ease</span></a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="hotels.html">Hotels</a>
+    <a href="my-bookings.html">My Bookings</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <p class="tagline">YOUR PERFECT STAY STARTS HERE</p>
+    <h1>Find Your Perfect<br>Place To Stay</h1>
+    <p>Discover beautiful hotels and enjoy unforgettable experiences.</p>
+
+    <form id="searchForm" class="search-box">
+      <div>
+        <label>Destination</label>
+        <input id="city" type="text" placeholder="Enter city" required>
+      </div>
+      <div>
+        <label>Check In</label>
+        <input id="checkin" type="date" required>
+      </div>
+      <div>
+        <label>Check Out</label>
+        <input id="checkout" type="date" required>
+      </div>
+      <button type="submit">Search Hotels</button>
+    </form>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-heading">
+    <div>
+      <p class="tagline">EXPLORE</p>
+      <h2>Popular Hotels</h2>
+    </div>
+    <a href="hotels.html" class="view-link">View All →</a>
+  </div>
+
+  <div id="featuredHotels" class="hotel-grid"></div>
+</section>
+
+<section class="why-us">
+  <h2>Why Choose StayEase?</h2>
+  <div class="features">
+    <div><h3>🏨 Best Hotels</h3><p>Find comfortable stays.</p></div>
+    <div><h3>💰 Best Prices</h3><p>Affordable hotel options.</p></div>
+    <div><h3>🔒 Easy Booking</h3><p>Simple booking experience.</p></div>
+  </div>
+</section>
+
+<footer>
+  <h2>StayEase</h2>
+  <p>Find your stay. Make memories.</p>
+  <p>© 2026 StayEase. All rights reserved.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
